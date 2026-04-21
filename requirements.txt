@@ -1,7 +1,7 @@
 pygame==2.1.2
 click==7.1.2
 vtjp==0.1.14
-python-dotenv==0.14.0
+python-dotenv==1.2.2
 google-api-python-client
 python-dateutil
 workalendar==10.3.0
